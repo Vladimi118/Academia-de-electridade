@@ -1,0 +1,492 @@
+body {
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: #003366;
+}
+
+h2 {
+    color: #985b00;
+}
+
+p {
+    font-size: 18px;
+}
+nav {
+    background-color: #003366;
+    padding: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: orange;
+}
+section {
+    background-color: white;
+    padding: 30px;
+    margin: 30px auto;
+    max-width: 800px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px #cccccc;
+}
+
+section li {
+    padding: 12px;
+    color: #003366;
+    font-size: 18px;
+}
+.botao {
+    display: inline-block;
+    background-color: #003366;
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.botao:hover {
+    background-color: orange;
+}
+#calculadoras label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+#calculadoras input {
+    width: 90%;
+    padding: 12px;
+    margin: 8px 0;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+#calculadoras button {
+    background-color: #003366;
+    color: white;
+    padding: 12px;
+    margin: 5px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#calculadoras button:hover {
+    background-color: #e69500;
+}
+
+#resultado {
+    color: green;
+    font-size: 24px;
+    font-weight: bold;
+}
+#exercicios h3 {
+    color: #003366;
+    margin-top: 30px;
+}
+
+#exercicios button {
+    background-color: #003366;
+    color: white;
+    padding: 12px 20px;
+    margin: 5px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#exercicios button:hover {
+    background-color: #e69500;
+}
+
+#exercicios p {
+    font-size: 18px;
+}
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 10px;
+    }
+
+    section {
+        margin: 15px;
+        padding: 20px;
+    }
+
+    #calculadoras input {
+        width: 90%;
+    }
+
+    button {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    h1 {
+        font-size: 28px;
+    }
+}
+footer {
+    background-color: #003366;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+footer a {
+    color: #ffcc33;
+    text-decoration: none;
+}
+ 
+/* Ajustes para ecrãs pequenos e navegação. */
+* {
+    box-sizing: border-box;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#aprender a {
+    color: #003366;
+}
+
+button:focus-visible, a:focus-visible, input:focus-visible {
+    outline: 3px solid #b76a00;
+    outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
+
+    #calculadoras input {
+        width: 100%;
+    }
+
+    #calculadoras button, #exercicios button {
+        width: 100%;
+        margin: 5px 0;
+    }
+}
+
+
+/* Imagens e ilustrações educativas */
+.apresentacao {
+    max-width: 1060px;
+    margin: 28px auto;
+    display: grid;
+    grid-template-columns: 1fr 1.15fr;
+    align-items: center;
+    background: white;
+    padding: 24px;
+    gap: 24px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px #ccd5de;
+}
+
+.apresentacao h1 {
+    font-size: clamp(26px, 3.4vw, 42px);
+    margin: 0 0 10px;
+}
+
+.apresentacao h2 {
+    margin: 0 0 12px;
+}
+
+.imagem-principal, .figura-aula img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.figura-aula {
+    margin: 20px 0;
+}
+
+.figura-aula figcaption, .legenda-imagem {
+    font-size: 15px;
+    color: #465769;
+    margin-top: 10px;
+}
+
+.comparacao-circuitos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    margin: 20px 0 8px;
+}
+
+.cartao-circuito {
+    border: 1px solid #cbd9e5;
+    background: #f0f4f8;
+    border-radius: 10px;
+    padding: 16px;
+}
+
+.cartao-circuito h3 {
+    color: #003366;
+    margin: 0 0 15px;
+}
+
+.circuito-serie, .circuito-paralelo {
+    position: relative;
+    min-height: 100px;
+    align-items: center;
+    justify-content: center;
+}
+
+.circuito-serie {
+    display: flex;
+    gap: 18px;
+}
+
+.circuito-serie::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: #003366;
+}
+
+.circuito-paralelo {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+    border-left: 3px solid #003366;
+    border-right: 3px solid #003366;
+}
+
+.circuito-paralelo::before, .circuito-paralelo::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: #003366;
+}
+
+.circuito-paralelo::before { top: 22%; }
+.circuito-paralelo::after { top: 77%; }
+
+.circuito-serie span, .circuito-paralelo span {
+    display: inline-block;
+    position: relative;
+    z-index: 1;
+    min-width: 48px;
+    padding: 7px 10px;
+    background: white;
+    color: #003366;
+    border: 2px solid #003366;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+@media (max-width: 650px) {
+    .apresentacao, .comparacao-circuitos {
+        grid-template-columns: 1fr;
+    }
+
+    .apresentacao {
+        margin: 15px;
+        padding: 16px;
+    }
+}
+
+/* Conteúdos aprofundados e revisão */
+.conteudo-aula {
+    text-align: left;
+    line-height: 1.65;
+    color: #23384a;
+}
+.conteudo-aula h3 {
+    color: #003366;
+    margin: 28px 0 10px;
+}
+.conteudo-aula p {
+    margin: 8px 0 15px;
+}
+.conteudo-aula li {
+    padding: 5px 0;
+}
+.tabela-aula {
+    overflow-x: auto;
+    margin: 14px 0 20px;
+}
+.tabela-aula table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+.tabela-aula th, .tabela-aula td {
+    border: 1px solid #d5e0e9;
+    text-align: left;
+    padding: 10px;
+    vertical-align: middle;
+}
+.tabela-aula th {
+    background: #003366;
+    color: white;
+}
+.tabela-aula tbody tr:nth-child(even) {
+    background: #f0f4f8;
+}
+.exemplo-aula {
+    padding: 16px;
+    border-left: 4px solid #e69500;
+    background: #f6f8fb;
+    border-radius: 6px;
+    margin: 15px 0;
+}
+.exemplo-aula p:last-child {
+    margin-bottom: 0;
+}
+.formula-aula {
+    font-size: 21px;
+    padding: 12px;
+    text-align: center;
+    font-weight: bold;
+    color: #003366;
+    background: #edf4fb;
+    border-radius: 8px;
+}
+.conteudo-aula details {
+    border: 1px solid #d5e0e9;
+    border-radius: 8px;
+    margin: 9px 0;
+    padding: 12px;
+    background: white;
+}
+.conteudo-aula summary {
+    cursor: pointer;
+    font-weight: bold;
+    color: #003366;
+}
+.conteudo-aula details p {
+    margin: 10px 0 0;
+}
+.simbolo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: #003366;
+    font-weight: bold;
+    font-size: 20px;
+}
+.simbolo-resistor {
+    border: 2px solid #003366;
+    min-width: 46px;
+    min-height: 24px;
+}
+.simbolo-lampada {
+    border: 2px solid #003366;
+    border-radius: 50%;
+    width: 32px;
+    height: 32px;
+    font-size: 27px;
+    line-height: 1;
+}
+.simbolo-chave {
+    white-space: nowrap;
+}
+.planta-exemplo {
+    background: #f4f8fc;
+    border: 1px solid #bccfe0;
+    border-radius: 10px;
+    padding: 16px;
+    margin: 20px 0;
+}
+.planta-cabecalho {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 14px;
+    color: #003366;
+    margin-bottom: 12px;
+}
+.planta-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    border: 2px solid #003366;
+    gap: 2px;
+    background: #003366;
+}
+.divisao {
+    background: #ffffff;
+    padding: 10px;
+    min-height: 100px;
+    text-align: center;
+}
+.corredor {
+    grid-column: 1 / -1;
+    min-height: 75px;
+}
+.marcas-planta {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 12px;
+}
+.marca-luz, .marca-tomada {
+    display: inline-block;
+    font-size: 16px;
+    padding: 3px 6px;
+    border-radius: 4px;
+    border: 1px solid #c7d7e7;
+    background: #f0f4f8;
+    color: #003366;
+    white-space: nowrap;
+}
+.legenda-planta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 12px;
+    font-size: 14px;
+}
+.aviso-seguranca {
+    background: #fff3d4;
+    border: 1px solid #dfb34c;
+    padding: 16px;
+    border-radius: 7px;
+    margin: 20px 0;
+    color: #503700;
+}
+.aviso-seguranca p {
+    margin: 8px 0 0;
+}
+.referencias {
+    overflow-wrap: anywhere;
+}
+.referencias li {
+    text-align: left;
+    padding: 7px;
+}
+.referencias a {
+    color: #003366;
+}
+@media (max-width: 420px) {
+    .planta-exemplo { padding: 10px; }
+    .divisao { padding: 8px 4px; }
+    .marca-luz, .marca-tomada { font-size: 13px; }
+    .tabela-aula th, .tabela-aula td { padding: 7px; }
+}

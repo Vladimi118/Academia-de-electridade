@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vladimir Gomes Có - Academia de Eletricidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="#">Início</a>
+    <a href="#aprender">Aprender</a>
+    <a href="#calculadoras">Calculadoras</a>
+    <a href="#exercicios">Exercícios</a>
+    <a href="#sobre">Sobre nós</a>
+</nav>
+<header class="apresentacao">
+    <div class="apresentacao-texto">
+        <h1>Vladimir Gomes Có</h1>
+        <h2>Academia de Eletricidade</h2>
+        <p>Aprende eletricidade do zero, com aulas explicadas, exemplos e exercícios de revisão.</p>
+        <a class="botao" href="#aprender">Começar a aprender</a>
+    </div>
+    <img class="imagem-principal" src="imagens/academia.png"
+        alt="Mesa de estudo com multímetro, componentes eletrónicos e caderno"
+        width="1672" height="941">
+</header>
+<section id="aprender">
+    <h2>O que vais aprender?</h2>
+
+    <ul>
+        <li><a href="#aula1">Aula 1 - Fundamentos de eletricidade</a></li>
+        <li><a href="#aula2">Aula 2 - Lei de Ohm</a></li>
+        <li><a href="#aula3">Aula 3 - Corrente contínua e alternada</a></li>
+        <li><a href="#aula4">Aula 4 - Circuitos em série e paralelo</a></li>
+        <li><a href="#aula5">Aula 5 - Simbologia elétrica</a></li>
+        <li><a href="#aula6">Aula 6 - Leitura e interpretação de projetos e esquemas elétricos</a></li>
+        <li><a href="#aula7">Aula 7 - Segurança elétrica</a></li>
+        <li>Fundamentos de instalações elétricas (em preparação)</li>
+    </ul>
+</section>
+<section id="aula1">
+    <h2>Aula 1 - Fundamentos de Eletricidade</h2>
+
+    <h3>O que é a eletricidade?</h3>
+    <p>A eletricidade é um conjunto de fenómenos
+        associados às cargas elétricas.</p>
+
+    <h3>Tensão elétrica (V)</h3>
+    <p>É a diferença de potencial elétrico entre dois pontos.</p>
+
+    <h3>Corrente elétrica (A)</h3>
+    <p>É o movimento ordenado de cargas elétricas.</p>
+
+    <h3>Resistência elétrica (Ω)</h3>
+    <p>É a oposição à passagem da corrente elétrica.</p>
+
+    <div class="conteudo-aula">
+        <h3>1.1 — Cargas e materiais</h3>
+        <p>A matéria contém partículas com carga positiva e negativa. Num condutor, algumas cargas podem deslocar-se com facilidade; num isolante, esse movimento é muito mais limitado.</p>
+        <p>O cobre é um exemplo de condutor; a borracha e certos plásticos são exemplos de materiais isolantes. Nenhum exemplo deve ser interpretado como garantia de proteção numa situação real.</p>
+        <h3>1.2 — As três grandezas fundamentais</h3>
+        <div class="tabela-aula"><table>
+            <thead><tr><th>Grandeza</th><th>Símbolo</th><th>Unidade</th><th>Significado</th></tr></thead>
+            <tbody>
+                <tr><td>Tensão</td><td>U</td><td>Volt (V)</td><td>Diferença de potencial entre dois pontos</td></tr>
+                <tr><td>Corrente</td><td>I</td><td>Ampere (A)</td><td>Quantidade de carga que atravessa uma secção por unidade de tempo</td></tr>
+                <tr><td>Resistência</td><td>R</td><td>Ohm (Ω)</td><td>Oposição à passagem da corrente</td></tr>
+            </tbody>
+        </table></div>
+        <h3>1.3 — Conversão de unidades</h3>
+        <div class="exemplo-aula"><strong>Exemplo resolvido</strong>
+            <p>250 mA = 250 ÷ 1000 = 0,25 A.</p>
+            <p>2,2 kΩ = 2,2 × 1000 = 2200 Ω.</p>
+        </div>
+        <h3>Verifica o que aprendeste</h3>
+        <details><summary>Converte 75 mA em amperes.</summary><p>75 ÷ 1000 = <strong>0,075 A</strong>.</p></details>
+        <details><summary>Qual a diferença entre tensão e corrente?</summary><p>A tensão é uma diferença de potencial; a corrente é a rapidez com que as cargas atravessam uma secção.</p></details>
+    </div>
+</section>
+<section id="aula2">
+    <h2>Aula 2 - Lei de Ohm</h2>
+
+    <p>A Lei de Ohm relaciona a tensão,
+        a corrente e a resistência elétrica.</p>
+
+    <h3>Fórmulas</h3>
+
+    <ul>
+        <li>Tensão: U = R × I</li>
+        <li>Corrente: I = U / R</li>
+        <li>Resistência: R = U / I</li>
+    </ul>
+    <h3>Exemplo teórico</h3>
+    <p>R = 10 Ω e I = 0,2 A</p>
+    <p>U = 10 × 0,2 = 2 V</p>
+
+    <a class="botao" href="#calculadoras">
+        Experimentar a calculadora
+    </a>
+
+    <div class="conteudo-aula">
+        <h3>2.1 — Quando podemos aplicar a Lei de Ohm?</h3>
+        <p>Num resistor óhmico ideal, mantendo a resistência constante, aumentar a tensão aumenta a corrente na mesma proporção. Nem todos os componentes se comportam desta forma.</p>
+        <h3>2.2 — Escolher a fórmula certa</h3>
+        <div class="tabela-aula"><table>
+            <thead><tr><th>Grandeza desconhecida</th><th>Dados conhecidos</th><th>Fórmula</th></tr></thead>
+            <tbody><tr><td>Tensão</td><td>R e I</td><td>U = R × I</td></tr>
+            <tr><td>Corrente</td><td>U e R</td><td>I = U / R</td></tr>
+            <tr><td>Resistência</td><td>U e I</td><td>R = U / I</td></tr></tbody>
+        </table></div>
+        <div class="exemplo-aula"><strong>Exemplo 1 — Corrente</strong>
+            <p>Num modelo teórico, U = 6 V e R = 12 Ω.</p><p>I = 6 ÷ 12 = <strong>0,5 A</strong>.</p>
+        </div>
+        <div class="exemplo-aula"><strong>Exemplo 2 — Resistência</strong>
+            <p>U = 3 V e I = 0,15 A.</p><p>R = 3 ÷ 0,15 = <strong>20 Ω</strong>.</p>
+        </div>
+        <h3>2.3 — Introdução à potência elétrica</h3>
+        <p>Em corrente contínua, num modelo resistivo, a potência P indica a energia transferida por unidade de tempo. Mede-se em watts (W).</p>
+        <p class="formula-aula">P = U × I</p>
+        <p>Exemplo teórico: P = 3 V × 0,05 A = 0,15 W.</p>
+        <p>Estes cálculos são educativos; não são critérios para dimensionar instalações reais.</p>
+        <h3>Verifica o que aprendeste</h3>
+        <details><summary>U = 4 V e R = 20 Ω. Qual é I?</summary><p>I = 4 ÷ 20 = <strong>0,2 A</strong>.</p></details>
+        <details><summary>R = 15 Ω e I = 0,1 A. Qual é U?</summary><p>U = 15 × 0,1 = <strong>1,5 V</strong>.</p></details>
+    </div>
+</section>
+<section id="aula3">
+    <h2>Aula 3 - Corrente Contínua e Alternada</h2>
+
+    <h3>Corrente contínua (DC)</h3>
+    <p>O sentido da corrente elétrica não se inverte.</p>
+
+    <h4>Exemplos:</h4>
+    <ul>
+        <li>Pilhas</li>
+        <li>Baterias</li>
+        <li>Painéis solares</li>
+    </ul>
+
+    <h3>Corrente alternada (AC)</h3>
+    <p>A corrente elétrica muda periodicamente de sentido.</p>
+
+    <h4>Exemplos:</h4>
+    <ul>
+        <li>Rede elétrica doméstica</li>
+        <li>Redes de distribuição elétrica</li>
+    </ul>
+
+    <h3>Diferença principal</h3>
+    <p>DC: sentido constante.</p>
+    <p>AC: sentido alternado.</p>
+
+    <div class="conteudo-aula">
+        <h3>3.1 — Comparar a corrente ao longo do tempo</h3>
+        <p>Em DC, o sentido não se inverte, embora a intensidade possa variar. Em AC, o sentido alterna. Uma onda sinusoidal é um exemplo comum de comportamento alternado.</p>
+        <div class="tabela-aula"><table>
+            <thead><tr><th>Instante teórico</th><th>DC constante</th><th>AC sinusoidal (exemplo)</th></tr></thead>
+            <tbody><tr><td>0</td><td>2 A</td><td>0 A</td></tr>
+            <tr><td>T/4</td><td>2 A</td><td>+2 A</td></tr>
+            <tr><td>T/2</td><td>2 A</td><td>0 A</td></tr>
+            <tr><td>3T/4</td><td>2 A</td><td>−2 A</td></tr>
+            <tr><td>T</td><td>2 A</td><td>0 A</td></tr></tbody>
+        </table></div>
+        <p class="legenda-imagem">O sinal negativo representa o sentido oposto ao escolhido como referência.</p>
+        <h3>3.2 — Frequência e período</h3>
+        <p>A frequência f conta quantos ciclos completos ocorrem num segundo. A unidade é o hertz (Hz). O período T é a duração de um ciclo, em segundos.</p>
+        <p class="formula-aula">T = 1 / f</p>
+        <div class="exemplo-aula"><strong>Exemplo teórico</strong><p>Se f = 5 Hz, então T = 1 ÷ 5 = <strong>0,2 s</strong>.</p></div>
+        <h3>Verifica o que aprendeste</h3>
+        <details><summary>Um sinal completa 10 ciclos por segundo. Qual é a frequência?</summary><p><strong>10 Hz</strong>. O período é 0,1 s.</p></details>
+        <details><summary>Uma corrente varia de intensidade sem inverter o sentido. É obrigatoriamente AC?</summary><p>Não. A corrente contínua pode variar em intensidade sem mudar de sentido.</p></details>
+    </div>
+</section>
+<section id="aula4">
+    <h2>Aula 4 - Circuitos em Série e Paralelo</h2>
+    <div class="comparacao-circuitos">
+        <div class="cartao-circuito">
+            <h3>Série</h3>
+            <div class="circuito-serie" role="img" aria-label="R1 e R2 representadas em sequência num único caminho">
+                <span>R₁</span><span>R₂</span>
+            </div>
+            <p>Um único caminho</p>
+        </div>
+        <div class="cartao-circuito">
+            <h3>Paralelo</h3>
+            <div class="circuito-paralelo" role="img" aria-label="R1 e R2 representadas em dois ramos distintos">
+                <span>R₁</span><span>R₂</span>
+            </div>
+            <p>Dois ramos</p>
+        </div>
+    </div>
+    <p class="legenda-imagem">Representação conceptual para estudo.</p>
+
+
+    <h3>Circuito em série</h3>
+
+    <p>Os componentes estão ligados sequencialmente.</p>
+    <p>A corrente é igual em todos os componentes.</p>
+    <p>Resistência total: Rt = R1 + R2 + R3</p>
+
+    <h3>Circuito em paralelo</h3>
+
+    <p>Os componentes estão ligados em diferentes ramos.</p>
+    <p>A tensão é igual em todos os ramos.</p>
+    <p>1/Rt = 1/R1 + 1/R2 + 1/R3</p>
+
+    <h3>Exemplo teórico</h3>
+    <p>Duas resistências de 10 Ω:</p>
+    <p>Em série: Rt = 20 Ω</p>
+    <p>Em paralelo: Rt = 5 Ω</p>
+
+    <div class="conteudo-aula">
+        <h3>4.1 — Comparação dos dois modelos</h3>
+        <div class="tabela-aula"><table>
+            <thead><tr><th>Propriedade</th><th>Série</th><th>Paralelo</th></tr></thead>
+            <tbody><tr><td>Corrente</td><td>Igual nos componentes</td><td>Pode ser diferente em cada ramo</td></tr>
+            <tr><td>Tensão</td><td>Divide-se pelos componentes</td><td>Igual entre os mesmos dois nós</td></tr>
+            <tr><td>Resistência equivalente</td><td>Soma das resistências</td><td>Inferior à menor resistência positiva</td></tr></tbody>
+        </table></div>
+        <h3>4.2 — Dois exemplos resolvidos</h3>
+        <p>Considere dois resistores ideais: R₁ = 12 Ω e R₂ = 6 Ω.</p>
+        <div class="exemplo-aula"><strong>Em série</strong><p>Rₜ = 12 + 6 = <strong>18 Ω</strong>.</p></div>
+        <div class="exemplo-aula"><strong>Em paralelo</strong><p>1/Rₜ = 1/12 + 1/6 = 3/12</p><p>Rₜ = 12/3 = <strong>4 Ω</strong>.</p></div>
+        <p>Observa que 4 Ω é menor do que 6 Ω, a menor das resistências originais.</p>
+        <h3>Verifica o que aprendeste</h3>
+        <details><summary>Três resistências de 4 Ω, 6 Ω e 10 Ω em série. Qual é Rₜ?</summary><p>4 + 6 + 10 = <strong>20 Ω</strong>.</p></details>
+        <details><summary>Duas resistências iguais de 8 Ω em paralelo. Qual é Rₜ?</summary><p>8 ÷ 2 = <strong>4 Ω</strong>.</p></details>
+    </div>
+</section>
+<section id="aula5">
+    <h2>Aula 5 - Simbologia Elétrica</h2>
+    <figure class="figura-aula">
+        <img src="imagens/componentes.png" alt="Resistência, interruptor, LED e fusível separados"
+            width="1672" height="941" loading="lazy">
+        <figcaption>Exemplos ilustrativos de componentes: resistência, interruptor, LED e fusível.</figcaption>
+    </figure>
+
+
+    <p>Os símbolos elétricos representam componentes
+        e equipamentos nos desenhos técnicos.</p>
+
+    <h3>Principais componentes</h3>
+
+    <ul>
+        <li>Interruptor: comando de um circuito.</li>
+        <li>Tomada: ponto de alimentação elétrica.</li>
+        <li>Lâmpada: dispositivo de iluminação.</li>
+        <li>Disjuntor: dispositivo de proteção.</li>
+        <li>Resistência: componente que limita a corrente.</li>
+        <li>Ligação à terra: elemento de proteção das instalações elétricas.</li>
+        <li>Quadro elétrico: distribuição e proteção.</li>
+    </ul>
+
+    <p>Os símbolos devem ser interpretados de acordo
+        com a legenda do projeto elétrico.</p>
+
+    <div class="conteudo-aula">
+        <h3>5.1 — Símbolo, referência e componente</h3>
+        <p>Um símbolo é uma representação gráfica. Uma referência é um identificador que permite distinguir elementos. A legenda esclarece a convenção utilizada no desenho.</p>
+        <p>Existem convenções técnicas normalizadas, como as da IEC 60617. Consulta sempre a legenda do documento em estudo: os exemplos abaixo são didáticos e não substituem a norma.</p>
+        <div class="tabela-aula"><table>
+            <thead><tr><th>Componente</th><th>Representação gráfica simplificada</th><th>Função conceptual</th></tr></thead>
+            <tbody>
+                <tr><td>Resistência</td><td><span class="simbolo simbolo-resistor" aria-label="Retângulo com terminais">R</span></td><td>Oposição à corrente</td></tr>
+                <tr><td>Iluminação</td><td><span class="simbolo simbolo-lampada" aria-label="Círculo com cruz">×</span></td><td>Representação de um ponto de luz</td></tr>
+                <tr><td>Interruptor</td><td><span class="simbolo simbolo-chave" aria-label="Símbolo simplificado de contacto aberto">○╱○</span></td><td>Comando de um circuito</td></tr>
+                <tr><td>Fusível</td><td><span class="simbolo simbolo-resistor" aria-label="Caixa marcada F">F</span></td><td>Dispositivo de proteção</td></tr>
+            </tbody>
+        </table></div>
+        <h3>5.2 — Ler uma legenda didática</h3>
+        <p>Numa legenda fictícia, IL significa iluminação e TM significa tomada. Assim, IL-01 e IL-02 são identificadores de dois pontos de iluminação distintos. Estas abreviaturas são criadas para o exemplo da Aula 6, não são um código obrigatório.</p>
+        <h3>Verifica o que aprendeste</h3>
+        <details><summary>O que distingue uma referência de um símbolo?</summary><p>A referência identifica um elemento; o símbolo representa graficamente o tipo de elemento.</p></details>
+        <details><summary>Se um símbolo for desconhecido, onde deves procurar o seu significado?</summary><p>Na legenda e na documentação técnica correspondente ao desenho.</p></details>
+    </div>
+</section>
+<section id="aula6">
+    <h2>Aula 6 - Leitura de Projetos Elétricos</h2>
+    <figure class="figura-aula">
+        <img src="imagens/projeto.png" alt="Ilustração de uma planta arquitetónica com divisões"
+            width="1672" height="941" loading="lazy">
+        <figcaption>Exemplo visual de planta arquitetónica. Não é um projeto elétrico executável.</figcaption>
+    </figure>
+
+
+    <h3>O que é um projeto elétrico?</h3>
+    <p>É um conjunto de documentos e desenhos técnicos
+        que representam uma instalação elétrica.</p>
+
+    <h3>Elementos de um projeto elétrico</h3>
+
+    <ul>
+        <li>Planta arquitetónica</li>
+        <li>Legenda de símbolos</li>
+        <li>Pontos de iluminação</li>
+        <li>Tomadas e interruptores</li>
+        <li>Quadros elétricos</li>
+        <li>Esquemas unifilares</li>
+        <li>Identificação dos circuitos</li>
+    </ul>
+
+    <h3>Como interpretar um projeto?</h3>
+
+    <ol>
+        <li>Identificar o tipo de desenho.</li>
+        <li>Consultar a legenda dos símbolos.</li>
+        <li>Identificar os espaços representados.</li>
+        <li>Reconhecer os componentes elétricos.</li>
+        <li>Interpretar as referências dos circuitos.</li>
+    </ol>
+
+    <p>Esta aula destina-se à interpretação de desenhos.
+        A execução de instalações exige profissionais qualificados.</p>
+
+    <div class="conteudo-aula">
+        <h3>6.1 — Tipos de documentos</h3>
+        <div class="tabela-aula"><table>
+            <thead><tr><th>Documento</th><th>Informação representada</th></tr></thead>
+            <tbody><tr><td>Planta arquitetónica</td><td>Organização dos espaços e divisões</td></tr>
+            <tr><td>Planta de eletricidade</td><td>Posição e identificação dos elementos elétricos representados</td></tr>
+            <tr><td>Esquema unifilar</td><td>Relações elétricas de forma esquemática e simplificada</td></tr>
+            <tr><td>Legenda</td><td>Significado dos símbolos e abreviaturas do desenho</td></tr>
+            <tr><td>Memória descritiva</td><td>Descrição do âmbito e critérios gerais do projeto</td></tr></tbody>
+        </table></div>
+        <h3>6.2 — Ler o cabeçalho de um desenho</h3>
+        <p>Para interpretar um documento, identifica primeiro o seu título, a folha, a revisão e o âmbito. Estes elementos permitem perceber qual o desenho que estás a consultar.</p>
+        <div class="exemplo-aula"><strong>Exemplo de identificação fictícia</strong><p>Projeto didático · Folha E-01 · Revisão B · Planta de estudo, sem escala.</p></div>
+        <h3>6.3 — Planta fictícia para interpretação</h3>
+        <p>Observa as divisões e os identificadores. As posições e marcas são exemplos inventados apenas para estudar leitura de documentos; não representam uma instalação executável.</p>
+        <figure class="planta-exemplo">
+            <div class="planta-cabecalho"><strong>E-01 · Planta didática</strong><span>Rev. B · Sem escala</span></div>
+            <div class="planta-grid">
+                <div class="divisao">
+                    <strong>Sala</strong>
+                    <div class="marcas-planta"><span class="marca-luz">⊗ <span>IL-01</span></span><span class="marca-tomada">▣ <span>TM-01</span></span></div>
+                </div>
+                <div class="divisao">
+                    <strong>Quarto</strong>
+                    <div class="marcas-planta"><span class="marca-luz">⊗ <span>IL-02</span></span><span class="marca-tomada">▣ <span>TM-02</span></span></div>
+                </div>
+                <div class="divisao corredor">
+                    <strong>Corredor</strong>
+                    <div class="marcas-planta"><span class="marca-luz">⊗ <span>IL-03</span></span></div>
+                </div>
+            </div>
+            <figcaption class="legenda-planta"><span><strong>⊗ IL</strong> — iluminação</span><span><strong>▣ TM</strong> — tomada</span></figcaption>
+        </figure>
+        <h3>6.4 — Análise guiada da planta</h3>
+        <ol>
+            <li>Nome do documento: planta didática E-01, revisão B.</li>
+            <li>Divisões representadas: sala, quarto e corredor.</li>
+            <li>IL-02: ponto de iluminação identificado no quarto.</li>
+            <li>TM-01: ponto de tomada identificado na sala.</li>
+            <li>Contagem: três identificadores de iluminação e dois de tomadas.</li>
+        </ol>
+        <p>O desenho não apresenta ligações, trajetos, dimensionamento nem outros pormenores de execução. Não se pode concluir como realizar uma instalação a partir deste exemplo.</p>
+        <h3>6.5 — Erros de interpretação a evitar</h3>
+        <ul><li>Adivinhar o significado de um símbolo sem consultar a legenda.</li>
+            <li>Confundir uma planta física com um esquema que representa relações elétricas.</li>
+            <li>Ignorar o número da folha e a revisão do documento.</li>
+            <li>Assumir que uma ilustração parcial é um projeto completo.</li>
+        </ul>
+        <h3>Verifica o que aprendeste</h3>
+        <details><summary>Em que divisão se encontra a referência TM-02?</summary><p>No <strong>quarto</strong>, segundo a planta didática.</p></details>
+        <details><summary>Quantos pontos de iluminação estão identificados?</summary><p><strong>Três</strong>: IL-01, IL-02 e IL-03.</p></details>
+        <details><summary>Este exemplo indica como efetuar as ligações elétricas?</summary><p>Não. É uma representação fictícia para interpretação de símbolos, não uma instrução de instalação.</p></details>
+    </div>
+</section>
+<section id="aula7">
+    <h2>Aula 7 - Segurança Elétrica</h2>
+    <figure class="figura-aula">
+        <img src="imagens/seguranca.png"
+            alt="Sinal de perigo elétrico, capacete e óculos de proteção"
+            width="1672" height="941" loading="lazy">
+        <figcaption>Ilustração de alerta e prevenção de riscos elétricos.</figcaption>
+    </figure>
+
+
+    <h3>Principais riscos</h3>
+
+    <ul>
+        <li>Choque elétrico</li>
+        <li>Curto-circuito</li>
+        <li>Sobrecarga</li>
+        <li>Incêndio de origem elétrica</li>
+    </ul>
+
+    <h3>Dispositivos de proteção</h3>
+
+    <ul>
+        <li>Disjuntor</li>
+        <li>Interruptor diferencial</li>
+        <li>Fusível</li>
+        <li>Ligação à terra</li>
+    </ul>
+
+    <h3>Prevenção</h3>
+    <p>Nunca tocar em condutores expostos.</p>
+    <p>As intervenções em instalações elétricas
+        devem ser realizadas por profissionais qualificados.</p>
+
+    <div class="conteudo-aula">
+        <h3>7.1 — Reconhecer situações de risco</h3>
+        <div class="tabela-aula"><table>
+            <thead><tr><th>Risco</th><th>Descrição geral</th></tr></thead>
+            <tbody><tr><td>Choque elétrico</td><td>Passagem de corrente pelo corpo.</td></tr>
+            <tr><td>Curto-circuito</td><td>Contacto elétrico não previsto através de um caminho de impedância muito baixa.</td></tr>
+            <tr><td>Sobrecarga</td><td>Corrente excessiva em relação ao funcionamento previsto de um circuito.</td></tr>
+            <tr><td>Arco elétrico</td><td>Descarga de energia elétrica através do ar.</td></tr></tbody>
+        </table></div>
+        <h3>7.2 — Proteção: compreender sem intervir</h3>
+        <p>O disjuntor e o fusível são dispositivos que podem interromper correntes excessivas. O interruptor diferencial atua perante determinadas correntes de fuga. Nenhum dispositivo garante, sozinho, proteção em todas as situações.</p>
+        <div class="aviso-seguranca"><strong>Segurança em primeiro lugar</strong>
+            <p>Não toques em cabos ou equipamentos danificados. Mantém-te afastado e alerta um adulto responsável ou um profissional. Em caso de perigo imediato ou acidente, contacta o 112 a partir de um local seguro. Não tentes reparar, abrir ou testar uma instalação.</p>
+        </div>
+        <p>Esta academia é um recurso de estudo teórico. A competência para intervir numa instalação real exige formação e profissionais devidamente habilitados.</p>
+        <h3>Verifica o que aprendeste</h3>
+        <details><summary>O que fazer perante um cabo desconhecido e danificado?</summary><p>Não tocar, manter distância e avisar um responsável.</p></details>
+        <details><summary>Um equipamento de proteção torna qualquer intervenção segura?</summary><p>Não. O uso de equipamento não substitui a formação, a avaliação de riscos e a intervenção profissional.</p></details>
+    </div>
+</section>
+<section id="calculadoras">
+    <h2>Calculadora da Lei de Ohm</h2>
+    <p>Ferramenta educativa para exercícios teóricos. Introduz os dois valores conhecidos.</p>
+    <label for="tensao">Tensão (V):</label>
+    <input type="number" id="tensao" step="0.1">
+    <label for="resistencia">Resistência (Ω):</label>
+    <input type="number" id="resistencia" step="0.1">
+
+    <label for="corrente">Corrente (A):</label>
+    <input type="number" id="corrente" step="0.1">
+
+    <button onclick="calcularTensao()">
+        Calcular tensão
+    </button>
+    <button onclick="calcularCorrente()">
+        Calcular corrente
+    </button>
+
+    <button onclick="calcularResistencia()">
+        Calcular resistência
+    </button>
+    <button onclick="limparCampos()">
+        Limpar
+    </button>
+    <p id="resultado" aria-live="polite"></p>
+</section>
+<section id="exercicios">
+    <h2>Exercícios de Eletricidade</h2>
+
+    <h3>Pergunta 1</h3>
+
+    <p>Qual é a unidade da resistência elétrica?</p>
+
+    <button onclick="verificarResposta('A')">
+        A - Volt
+    </button>
+
+    <button onclick="verificarResposta('B')">
+        B - Ohm
+    </button>
+
+    <button onclick="verificarResposta('C')">
+        C - Ampere
+    </button>
+
+    <p id="resultadoExercicio" aria-live="polite"></p>
+    <h3>Pergunta 2</h3>
+
+    <p>Uma resistência de 10 Ω é percorrida por uma corrente
+        de 2 A. Qual é a tensão?</p>
+
+    <button onclick="verificarResposta2('A')">
+        A - 5 V
+    </button>
+
+    <button onclick="verificarResposta2('B')">
+        B - 12 V
+    </button>
+
+    <button onclick="verificarResposta2('C')">
+        C - 20 V
+    </button>
+
+    <p id="resultadoExercicio2" aria-live="polite"></p>
+    <h3>Pergunta 3</h3>
+
+    <p>Qual destas fontes fornece corrente contínua?</p>
+
+    <button onclick="verificarResposta3('A')">
+        A - Pilha
+    </button>
+
+    <button onclick="verificarResposta3('B')">
+        B - Rede elétrica doméstica
+    </button>
+
+    <button onclick="verificarResposta3('C')">
+        C - Nenhuma das anteriores
+    </button>
+
+    <p id="resultadoExercicio3" aria-live="polite"></p>
+    <h3>Pergunta 4</h3>
+
+    <p>Duas resistências de 10 Ω e 20 Ω estão em série.
+        Qual é a resistência total?</p>
+
+    <button onclick="verificarResposta4('A')">
+        A - 10 Ω
+    </button>
+
+    <button onclick="verificarResposta4('B')">
+        B - 30 Ω
+    </button>
+
+    <button onclick="verificarResposta4('C')">
+        C - 200 Ω
+    </button>
+
+    <p id="resultadoExercicio4" aria-live="polite"></p>
+    <h3>Pergunta 5</h3>
+
+    <p>Qual é a principal função de um disjuntor?</p>
+
+    <button onclick="verificarResposta5('A')">
+        A - Produzir eletricidade
+    </button>
+
+    <button onclick="verificarResposta5('B')">
+        B - Aumentar a tensão
+    </button>
+
+    <button onclick="verificarResposta5('C')">
+        C - Proteger contra sobrecorrentes
+    </button>
+
+    <p id="resultadoExercicio5" aria-live="polite"></p>
+    <h3>Pergunta 6</h3>
+
+    <p>Qual é a função da legenda num projeto elétrico?</p>
+
+    <button onclick="verificarResposta6('A')">
+        A - Explicar o significado dos símbolos
+    </button>
+
+    <button onclick="verificarResposta6('B')">
+        B - Aumentar a potência elétrica
+    </button>
+
+    <button onclick="verificarResposta6('C')">
+        C - Calcular o consumo de energia
+    </button>
+
+    <p id="resultadoExercicio6" aria-live="polite"></p>
+    <h3>Pergunta 7</h3>
+
+    <p>O que devemos fazer ao encontrar um condutor elétrico exposto?</p>
+
+    <button onclick="verificarResposta7('A')">
+        A - Tocar no condutor
+    </button>
+
+    <button onclick="verificarResposta7('B')">
+        B - Manter distância e avisar um profissional
+    </button>
+
+    <button onclick="verificarResposta7('C')">
+        C - Ignorar o perigo
+    </button>
+
+    <p id="resultadoExercicio7" aria-live="polite"></p>
+</section>
+<section id="sobre">
+    <h2>Sobre nós</h2>
+
+    <h3>Academia de Eletricidade</h3>
+
+    <p>Projeto educativo criado por Vladimir Gomes Có,
+        com o objetivo de facilitar a aprendizagem da eletricidade.</p>
+
+    <h3>A nossa missão</h3>
+
+    <p>Disponibilizar conteúdos educativos, calculadoras
+        e exercícios interativos de forma simples e acessível.</p>
+
+    <p>Aprende. Calcula. Evolui.</p>
+</section>
+
+
+<section id="referencias" class="referencias">
+    <h2>Referências para aprofundar</h2>
+    <ul>
+        <li><a href="https://openstax.org/books/physics/pages/19-1-ohms-law">OpenStax — corrente, resistência e Lei de Ohm</a></li>
+        <li><a href="https://openstax.org/books/university-physics-volume-2/pages/10-summary">OpenStax — circuitos em série e paralelo</a></li>
+        <li><a href="https://openstax.org/books/university-physics-volume-2/pages/15-summary">OpenStax — corrente alternada</a></li>
+        <li><a href="https://tc3.iec.ch/standard-as-database/">IEC — informação sobre simbologia técnica normalizada</a></li>
+        <li><a href="https://dgeg.gov.pt/pt/areas-setoriais/energia/energia-eletrica/instalacoes-eletricas-de-servico-particular/atividades-e-profissionais/">DGEG — atividades e profissionais das instalações elétricas</a></li>
+        <li><a href="https://www.hse.gov.uk/ELECTRICITY/introduction.htm">HSE — introdução à segurança elétrica</a></li>
+        <li><a href="https://www.e-redes.pt/sites/eredes/files/2026-02/E-REDES-Riscos-Eletricos-Via-Publica-Folheto-v2.pdf">E-REDES — prevenção de riscos elétricos na via pública</a></li>
+    </ul>
+    <p>Os exemplos e as ilustrações da academia são materiais didáticos originais. A matéria não substitui formação ou documentação profissional.</p>
+</section>
+
+<footer>
+    <p>Vladimir Gomes Có - Academia de Eletricidade</p>
+    <p>Aprende. Calcula. Evolui.</p>
+    <a href="#referencias">Referências</a> · <a href="#">Voltar ao início ↑</a>
+</footer>
+
+<script>
+    function mostrarResultado(mensagem, erro = false) {
+        let resultado = document.getElementById("resultado");
+        resultado.innerText = mensagem;
+        resultado.style.color = erro ? "#b42318" : "green";
+    }
+
+    function valoresValidos(...valores) {
+        if (!valores.every(Number.isFinite)) {
+            mostrarResultado("Preenche os dois campos necessários.", true);
+            return false;
+        }
+        return true;
+    }
+
+    function apresentarCalculo(nome, valor, unidade) {
+        if (!Number.isFinite(valor)) {
+            mostrarResultado("O resultado está fora do intervalo numérico.", true);
+            return;
+        }
+        let numero = valor.toLocaleString("pt-PT", {maximumSignificantDigits: 12, useGrouping: false});
+        mostrarResultado(nome + ": " + numero + " " + unidade);
+    }
+
+    function calcularTensao() {
+        let R = document.getElementById("resistencia").valueAsNumber;
+        let I = document.getElementById("corrente").valueAsNumber;
+
+        if (!valoresValidos(R, I)) return;
+        apresentarCalculo("Tensão", R * I, "V");
+    }
+
+    function calcularCorrente() {
+        let U = document.getElementById("tensao").valueAsNumber;
+        let R = document.getElementById("resistencia").valueAsNumber;
+
+        if (!valoresValidos(U, R)) return;
+        if (R === 0) {
+            mostrarResultado("A resistência não pode ser zero neste cálculo.", true);
+            return;
+        }
+
+        apresentarCalculo("Corrente", U / R, "A");
+    }
+
+    function calcularResistencia() {
+        let U = document.getElementById("tensao").valueAsNumber;
+        let I = document.getElementById("corrente").valueAsNumber;
+
+        if (!valoresValidos(U, I)) return;
+        if (I === 0) {
+            mostrarResultado("A corrente não pode ser zero neste cálculo.", true);
+            return;
+        }
+
+        apresentarCalculo("Resistência", U / I, "Ω");
+    }
+
+    function verificarResposta7(resposta) {
+        let resultado = document.getElementById("resultadoExercicio7");
+
+        if (resposta === "B") {
+            resultado.innerText = "Correto! A segurança vem sempre em primeiro lugar.";
+            resultado.style.color = "green";
+        } else {
+            resultado.innerText = "Incorreto. Nunca toques em condutores expostos.";
+            resultado.style.color = "red";
+        }
+    }
+    function verificarResposta6(resposta) {
+        let resultado = document.getElementById("resultadoExercicio6");
+
+        if (resposta === "A") {
+            resultado.innerText = "Correto! A legenda explica o significado dos símbolos.";
+            resultado.style.color = "green";
+        } else {
+            resultado.innerText = "Incorreto. Tenta novamente.";
+            resultado.style.color = "red";
+        }
+    }
+    function verificarResposta5(resposta) {
+        let resultado = document.getElementById("resultadoExercicio5");
+
+        if (resposta === "C") {
+            resultado.innerText = "Correto! O disjuntor protege contra sobrecorrentes.";
+            resultado.style.color = "green";
+        } else {
+            resultado.innerText = "Incorreto. Tenta novamente.";
+            resultado.style.color = "red";
+        }
+    }
+    function verificarResposta4(resposta) {
+        let resultado = document.getElementById("resultadoExercicio4");
+
+        if (resposta === "B") {
+            resultado.innerText = "Correto! Rt = 10 + 20 = 30 Ω";
+            resultado.style.color = "green";
+        } else {
+            resultado.innerText = "Incorreto. Em série, somamos as resistências.";
+            resultado.style.color = "red";
+        }
+    }
+    function verificarResposta3(resposta) {
+        let resultado = document.getElementById("resultadoExercicio3");
+
+        if (resposta === "A") {
+            resultado.innerText = "Correto! A pilha fornece corrente contínua.";
+            resultado.style.color = "green";
+        } else {
+            resultado.innerText = "Incorreto. Tenta novamente.";
+            resultado.style.color = "red";
+        }
+    }
+    function verificarResposta2(resposta) {
+        let resultado = document.getElementById("resultadoExercicio2");
+
+        if (resposta === "C") {
+            resultado.innerText = "Correto! U = 10 × 2 = 20 V";
+            resultado.style.color = "green";
+        } else {
+            resultado.innerText = "Incorreto. Utiliza U = R × I.";
+            resultado.style.color = "red";
+        }
+    }
+    function verificarResposta(resposta) {
+        let resultado = document.getElementById("resultadoExercicio");
+
+        if (resposta === "B") {
+            resultado.innerText = "Correto! Parabéns.";
+            resultado.style.color = "green";
+        } else {
+            resultado.innerText = "Resposta incorreta. Tenta novamente.";
+            resultado.style.color = "red";
+        }
+    }
+    function limparCampos() {
+        document.getElementById("tensao").value = "";
+        document.getElementById("resistencia").value = "";
+        document.getElementById("corrente").value = "";
+        document.getElementById("resultado").innerText = "";
+    }
+</script>
+</body>
+</html>
